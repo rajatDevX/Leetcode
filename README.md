@@ -83,6 +83,7 @@
 | [0399-evaluate-division](https://github.com/rajatDevX/Leetcode/tree/master/0399-evaluate-division) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/rajatDevX/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rajatDevX/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 ## Stack
 |  |
 | ------- |
@@ -131,6 +132,7 @@
 | [0433-minimum-genetic-mutation](https://github.com/rajatDevX/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/rajatDevX/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rajatDevX/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 | [0909-snakes-and-ladders](https://github.com/rajatDevX/Leetcode/tree/master/0909-snakes-and-ladders) |
 ## Array
 |  |
@@ -228,6 +230,7 @@
 | [0207-course-schedule](https://github.com/rajatDevX/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/rajatDevX/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/rajatDevX/Leetcode/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 ## String
 |  |
 | ------- |
@@ -257,6 +260,7 @@
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/rajatDevX/Leetcode/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
@@ -359,6 +363,7 @@
 | [0295-find-median-from-data-stream](https://github.com/rajatDevX/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajatDevX/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0502-ipo](https://github.com/rajatDevX/Leetcode/tree/master/0502-ipo) |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -509,4 +514,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/rajatDevX/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
