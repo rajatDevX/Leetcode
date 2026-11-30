@@ -188,6 +188,7 @@
 | [0682-baseball-game](https://github.com/rajatDevX/Leetcode/tree/master/0682-baseball-game) |
 | [0909-snakes-and-ladders](https://github.com/rajatDevX/Leetcode/tree/master/0909-snakes-and-ladders) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rajatDevX/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [1046-last-stone-weight](https://github.com/rajatDevX/Leetcode/tree/master/1046-last-stone-weight) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rajatDevX/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Union-Find
 |  |
@@ -365,6 +366,7 @@
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajatDevX/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0502-ipo](https://github.com/rajatDevX/Leetcode/tree/master/0502-ipo) |
 | [0743-network-delay-time](https://github.com/rajatDevX/Leetcode/tree/master/0743-network-delay-time) |
+| [1046-last-stone-weight](https://github.com/rajatDevX/Leetcode/tree/master/1046-last-stone-weight) |
 ## Tournament Sort
 |  |
 | ------- |
