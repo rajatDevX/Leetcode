@@ -188,6 +188,7 @@
 | [0682-baseball-game](https://github.com/rajatDevX/Leetcode/tree/master/0682-baseball-game) |
 | [0909-snakes-and-ladders](https://github.com/rajatDevX/Leetcode/tree/master/0909-snakes-and-ladders) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rajatDevX/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [2073-time-needed-to-buy-tickets](https://github.com/rajatDevX/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Union-Find
 |  |
 | ------- |
@@ -372,6 +373,7 @@
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/rajatDevX/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [2073-time-needed-to-buy-tickets](https://github.com/rajatDevX/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -479,6 +481,7 @@
 | [0289-game-of-life](https://github.com/rajatDevX/Leetcode/tree/master/0289-game-of-life) |
 | [0682-baseball-game](https://github.com/rajatDevX/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/rajatDevX/Leetcode/tree/master/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/rajatDevX/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/rajatDevX/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Database
 |  |
