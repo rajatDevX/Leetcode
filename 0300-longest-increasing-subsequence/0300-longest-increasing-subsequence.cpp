@@ -1,22 +1,20 @@
-
 class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
-
-        vector<int> temp;
-
-        for(int i = 0; i < nums.size(); i++) {
-
-            if(temp.empty() || nums[i] > temp.back()) {
-                temp.push_back(nums[i]);
-            }
-            else {
-                int idx = lower_bound(temp.begin(), temp.end(), nums[i]) - temp.begin();
-
-                temp[idx] = nums[i];
+        int n=nums.size();
+        if(n==0) return 0;
+        vector<int>dp(n,1);
+        for(int i=1;i<n;i++){
+            for(int j=0;j<i;j++){
+                if(nums[j]<nums[i]){
+                    dp[i]=max(dp[i],dp[j]+1);
+                }
             }
         }
-
-        return temp.size();
+        int max1=0;
+        for(int i=0;i<n;i++){
+           max1=max(max1,dp[i]);
+        }
+        return  max1;
     }
 };
