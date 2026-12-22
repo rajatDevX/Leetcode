@@ -1,19 +1,32 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        int count=1;
-        sort(nums.begin(),nums.end());
-        int largest=nums[nums.size()-1];
-        int n=nums.size();
-        for(int i=n-2;i>=0;i--){
-            if(nums[i]!=nums[i+1]){
-                count++;
-                if(count==3){
-                    return nums[i];
-                }
-            }
+        long first=LONG_MIN;
+        long second=LONG_MIN;
+        long third=LONG_MIN;
 
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]==first||nums[i]==second||nums[i]==third){
+                continue;
+            }
+            if(nums[i]>first){
+                third=second;
+                second=first;
+                first=nums[i];
+            }
+            else if(nums[i]>second){
+               third=second;
+               second=nums[i];
+            }
+            else if(nums[i]>third){
+                third=nums[i];
+            }
+            
         }
-        return largest;
+        if(third==LONG_MIN){
+                return first;
+        }
+            return third;
+        
     }
 };
