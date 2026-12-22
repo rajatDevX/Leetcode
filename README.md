@@ -186,6 +186,7 @@
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajatDevX/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0380-insert-delete-getrandom-o1](https://github.com/rajatDevX/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0399-evaluate-division](https://github.com/rajatDevX/Leetcode/tree/master/0399-evaluate-division) |
+| [0414-third-maximum-number](https://github.com/rajatDevX/Leetcode/tree/master/0414-third-maximum-number) |
 | [0427-construct-quad-tree](https://github.com/rajatDevX/Leetcode/tree/master/0427-construct-quad-tree) |
 | [0502-ipo](https://github.com/rajatDevX/Leetcode/tree/master/0502-ipo) |
 | [0560-subarray-sum-equals-k](https://github.com/rajatDevX/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -364,6 +365,7 @@
 | [0242-valid-anagram](https://github.com/rajatDevX/Leetcode/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/rajatDevX/Leetcode/tree/master/0274-h-index) |
 | [0295-find-median-from-data-stream](https://github.com/rajatDevX/Leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0414-third-maximum-number](https://github.com/rajatDevX/Leetcode/tree/master/0414-third-maximum-number) |
 | [0502-ipo](https://github.com/rajatDevX/Leetcode/tree/master/0502-ipo) |
 ## Merge Sort
 |  |
