@@ -342,6 +342,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/rajatDevX/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0146-lru-cache](https://github.com/rajatDevX/Leetcode/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/rajatDevX/Leetcode/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/rajatDevX/Leetcode/tree/master/0206-reverse-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -445,6 +446,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajatDevX/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/rajatDevX/Leetcode/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/rajatDevX/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/rajatDevX/Leetcode/tree/master/0224-basic-calculator) |
 ## Data Stream
 |  |
