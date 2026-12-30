@@ -2,17 +2,17 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         unordered_map<int,int>mp;
-        vector<int>result1;
-        for(int i=0;i<nums.size();i++){
-            int result=target-nums[i];
-            if(mp.find(nums[i])!=mp.end()){
-                result1.push_back(mp[nums[i]]);
-                result1.push_back(i);
-                return result1;
+        vector<int>result;
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            int complement=target-nums[i];
+            if(mp.find(complement)!=mp.end()){
+                result.push_back(mp[complement]);
+                result.push_back(i);
             }
-            mp[target-nums[i]]=i;
+            mp[nums[i]]=i;
         }
-        return result1;
-
+         return result;
     }
+   
 };
